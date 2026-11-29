@@ -16,6 +16,7 @@
       vim-tmux-navigator
       nvim-lspconfig
       nvim-treesitter.withAllGrammars
+      nvim-treesitter-context
       gitsigns-nvim
       git-blame-nvim
       nvim-web-devicons
