@@ -3,14 +3,14 @@
   programs.lazygit = {
     enable = true;
 
-    settings.git.pagers = [
+    settings.git.diffRenderers = [
       {
         colorArg = "always";
-        pager = "delta --dark --paging=never --side-by-side";
+        command = "delta --dark --paging=never --side-by-side";
       }
       {
         colorArg = "always";
-        pager = "delta --dark --paging=never";
+        command = "delta --dark --paging=never";
       }
     ];
   };
