@@ -20,6 +20,9 @@ let
     gcc
     gdb
     gimp
+    gnome-tweaks
+    # gnomeExtensions.display-configuration-switcher
+    gnomeExtensions.vitals
     go
     gnumake
     handbrake
