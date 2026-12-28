@@ -39,15 +39,6 @@
   # Set your time zone.
   time.timeZone = "Europe/Lisbon";
 
-  # Enable the X11 windowing system.
-  services.xserver.enable = true;
-
-  # Configure keymap in X11
-  services.xserver.xkb = {
-    layout = "pt";
-    variant = "nodeadkeys";
-  };
-
   # Configure console keymap
   console.keyMap = "pt-latin1";
 

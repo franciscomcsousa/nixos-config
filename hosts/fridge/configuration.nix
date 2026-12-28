@@ -59,15 +59,6 @@
   # Dual boot compatibility with Windows
   time.hardwareClockInLocalTime = true;
 
-  # Enable the X11 windowing system.
-  services.xserver.enable = true;
-
-  # Configure keymap in X11
-  services.xserver.xkb = {
-    layout = "pt";
-    variant = "nodeadkeys";
-  };
-
   # Configure console keymap
   console.keyMap = "pt-latin1";
 
@@ -94,7 +85,6 @@
       "networkmanager"
       "wheel"
       "docker"
-      "user-with-access-to-virtualbox"
     ];
     shell = pkgs.zsh;
     packages = with pkgs; [ ];
@@ -113,6 +103,15 @@
       text = builtins.readFile ./display-toggle.sh;
     })
   ];
+
+  fileSystems."/steam-drive" = {
+    device = "/dev/disk/by-uuid/3b388548-d0a4-4164-910a-8293d0c955d2";
+    fsType = "ext4";
+    options = [
+      "defaults"
+      "nofail"
+    ];
+  };
 
   environment.interactiveShellInit = ''
     fastfetch
